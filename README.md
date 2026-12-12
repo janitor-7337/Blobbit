@@ -2,6 +2,10 @@
 
 A tiny transparent desktop pet that lives on your screen.
 
+<br>
+
+<img src="blobbit.png">
+
 ## Run
 
 ```bash
